@@ -1,0 +1,145 @@
+/* Hero Section */
+.hero-text {
+  margin-bottom: 2rem;
+}
+.hero-text h2 {
+  font-weight: 500;
+  font-size: 1.8rem;
+  color: #FF6BAA;
+  margin-bottom: 1rem;
+}
+.hero-img {
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(255, 78, 140, 0.3);
+}
+
+/* Ingredient Input Form */
+.ingredient-input {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.ingredient-input input {
+  padding: 0.8rem 1rem;
+  width: 380px;
+  border-radius: 15px;
+  border: 1px solid #FFBFD0;
+  font-size: 1rem;
+  outline: none;
+}
+
+.ingredient-input .dropdowns {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.ingredient-input select {
+  padding: 0.5rem 0.8rem;
+  border-radius: 15px;
+  border: 1px solid #FFBFD0;
+  outline: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.ingredient-input button {
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  border: none;
+  background: #FF4E8C;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(255, 78, 140, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.ingredient-input button:hover {
+  transform: scale(1.05);
+  background: #FF6BAA;
+  box-shadow: 0 8px 20px rgba(255, 78, 140, 0.4);
+}
+
+/* Recipe List */
+.ingredient-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Recipe Card */
+.recipe-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  padding: 1rem;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.recipe-card img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 0.8rem;
+}
+
+.recipe-card h3 {
+  color: #FF4E8C;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.recipe-card p {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
+
+.recipe-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  background: #FF85A2;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.recipe-card a:hover {
+  background: #FF4E8C;
+}
+
+/* No recipes text */
+.no-recipes {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #FF6BAA;
+  margin-top: 1.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ingredient-input input {
+    width: 220px;
+  }
+  .ingredient-list {
+    gap: 1rem;
+  }
+  .recipe-card {
+    width: 90%;
+  }
+  .hero-img {
+    width: 150px;
+  }
+}

@@ -1,0 +1,71 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset + Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #FFF5F7 0%, #FFD6DD 100%);
+  color: #4A1C2A;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Scrollbar cute style */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFBFD0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F5;
+}
+
+/* Page container */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.navbar .logo {
+  width: 80px;
+  margin-bottom: 0.5rem;
+}
+.navbar h1 {
+  font-size: 2.8rem;
+  color: #FF4E8C;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Headings */
+h2, h3, h4 {
+  font-family: 'Poppins', sans-serif;
+  color: #FF4E8C;
+  font-weight: 600;
+  text-align: center;
+}

@@ -1,0 +1,21 @@
+/* Recipe card */
+.recipe-card {
+  background: #fff0f5;
+  padding: 1rem 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(255, 78, 140, 0.2);
+  text-align: center;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.recipe-card h3 {
+  color: #FF4E8C;
+  margin-bottom: 0.5rem;
+}
+
+.recipe-card p {
+  color: #4A1C2A;
+  font-size: 0.95rem;
+  margin: 0.2rem 0;
+}
